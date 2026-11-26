@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - MainCanvas
+  - Nail
+  - Water Volume
+  - WaterCollider
+  - Water
+  - Tag0
+  - Button
+  - tag14
+  - New tag
+  - Screw
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Layer1
+  - Layer2
+  - Layer3
+  - Layer4
+  - Layer5
+  - Nail
+  - Nail3D
+  - IgnorePhysics
+  - L14
+  - L15
+  - L16
+  - MouseDownCollider
+  - ScrewBox
+  - Screw
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - Layer29
+  - Layer30
+  - Layer31
+  m_SortingLayers:
+  - name: BG
+    uniqueID: 3861709327
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: LayerItem
+    uniqueID: 4111151155
+    locked: 0
+  - name: GuideLayer
+    uniqueID: 70156503
+    locked: 0
+  m_RenderingLayers:
+  - Default
